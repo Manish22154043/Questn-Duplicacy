@@ -1,0 +1,41 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE specific files
+.idea/
+.vscode/
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+models.ipynb
+
+# Ignore all pickle files
+*.pkl
+
+# EXCEPT needed model files for prediction
+!model.pkl
+!cv.pkl
+!stopwords.pkl
+
+# Large datasets (ignore)
+questions.csv
+*.csv
+
+# Jupyter notebook autosave
+*.ipynb_checkpoints
