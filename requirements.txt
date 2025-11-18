@@ -1,0 +1,10 @@
+streamlit
+scikit-learn
+fuzzywuzzy
+distance
+bs4
+pandas 
+numpy
+matplotlib
+seaborn
+nltk
